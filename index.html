@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>EDUCA EDW | Aprende y crece</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="mejoras.css">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <header class="cabecera">
+
+        <div class="logo">
+            <span class="logo-icono">E</span>
+            <span>Educa<span class="Edw">Edw</span></span>
+        </div>
+
+        <nav class="menu">
+           <a href="#" onclick="mostrarInformacion(event)">Sobre Educa EDW</a>
+        </nav>
+
+    </header>
+
+    <!-- PORTADA PRINCIPAL -->
+    <main>
+
+        <section class="portada" id="inicio">
+
+            <div class="contenido-portada">
+
+                <span class="etiqueta">
+                    PLATAFORMA EDUCATIVA DIGITAL
+                </span>
+
+                <h1>
+                    Aprende hoy.<br>
+                    <span>Transforma tu futuro.</span>
+                </h1>
+
+                <p>
+                    Descubre nuevas oportunidades de aprendizaje,
+                    desarrolla tus habilidades y explora el mundo
+                    de la tecnología a través de Educa Edw.
+                </p>
+<button class="boton-comenzar" onclick="mostrarRegistro()">
+    Comenzar →
+</button>
+
+                <div class="mensaje-inferior">
+                    ✦ Aprende a tu ritmo, crece sin límites.
+                </div>
+
+            </div>
+
+            <div class="imagen-portada">
+
+                <img
+                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=85"
+                    alt="Estudiantes aprendiendo y trabajando en equipo"
+                >
+
+                <div class="logo">
+    <span class="logo-icono">E</span>
+    <span>EDUCA <span class="web">Edw</span></span>
+</div>
+
+            </div>
+
+        </section>
+
+       <footer>
+    <p>© 2026 EDUCA EDW | Plataforma Educativa Digital</p>
+</footer>
+
+    </main>
+  <!-- PANTALLA DE REGISTRO -->
+
+<section class="registro" id="registro">
+
+    <div class="contenedor-registro">
+
+        <div class="logo-registro">
+            <span class="logo-icono">E</span>
+            <span>EDUCA <span class="web">EDW</span></span>
+        </div>
+
+        <h1>¡Comienza tu aprendizaje!</h1>
+
+        <p class="subtitulo-registro">
+            Ingresa tus datos para continuar.
+        </p>
+
+        <form id="formularioRegistro">
+
+            <div class="campo">
+                <label for="nombre">Nombres</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingresa tus nombres"
+                    required
+                >
+            </div>
+
+            <div class="campo">
+                <label for="apellido">Apellidos</label>
+                <input
+                    type="text"
+                    id="apellido"
+                    placeholder="Ingresa tus apellidos"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="boton-registro">
+                Ingresar →
+            </button>
+
+        </form>
+
+        <button class="boton-volver" onclick="volverInicio()">
+            ← Volver a la portada
+        </button>
+
+    </div>
+
+</section>
+<!-- ==================================
+     AULA VIRTUAL EDUCA EDW
+================================== -->
+
+<section class="aula" id="aula">
+
+    <!-- CABECERA DEL AULA -->
+
+    <header class="cabecera-aula">
+
+        <div class="logo-aula">
+            <span class="logo-icono">E</span>
+
+            <div class="logo-texto">
+                <strong>EDUCA EDW</strong>
+                <small>Plataforma educativa digital</small>
+            </div>
+        </div>
+<!-- PERFIL VISIBLE EN EL AULA -->
+<div class="perfil-miniatura" id="perfilCursos">
+
+    <img
+        id="fotoCursos"
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+        alt="Foto del estudiante">
+
+    <div class="info-perfil-cursos">
+        <span id="nombrePerfilCursos">Estudiante</span>
+        <small>Mi perfil</small>
+    </div>
+
+</div>
+        <nav class="menu-aula">
+            <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+            <a href="#" onclick="mostrarPerfil(event)">Mi perfil</a>
+            <a href="#cursos">Cursos</a>
+    <!-- MENÚ DESPLEGABLE MÓDULOS -->
+<div class="menu-desplegable">
+
+    <a href="#" class="boton-modulos">
+        Módulos ▾
+    </a>
+
+    <div class="submenu-modulos">
+
+        <a href="#" onclick="mostrarContactos(event)">
+            📞 Contactos
+        </a>
+
+        <a href="#" onclick="mostrarRecursos(event)">
+            📚 Recursos
+        </a>
+
+    </div>
+
+</div>
+
+</nav>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+<div class="contenido-aula" id="cursos">
+
+    <!-- BIENVENIDA DEL ESTUDIANTE -->
+
+    <div class="bienvenida-estudiante">
+
+        <div class="texto-bienvenida-estudiante">
+            <h2>
+                👋 ¡Bienvenido,
+                <span id="nombreCompletoEstudiante">Estudiante</span>!
+            </h2>
+
+            <p>
+                Nos alegra tenerte en EDUCA EDW.
+                Continúa aprendiendo, explorando y desarrollando
+                nuevas habilidades.
+            </p>
+        </div>
+
+        <div class="icono-bienvenida-estudiante">
+            🎓
+        </div>
+
+    </div>
+
+
+    <!-- TÍTULO DE CURSOS -->
+
+    <div class="titulo-cursos">
+
+            <div class="icono-cursos">📚</div>
+
+            <div>
+                <h1>Mis Cursos</h1>
+
+                <p>
+                    Aquí encontrarás los cursos que llevarás durante tu formación.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- TARJETAS DE CURSOS -->
+
+        <div class="lista-cursos">
+
+
+            <!-- CURSO 1 -->
+
+            <article class="tarjeta-curso">
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80"
+                     alt="Computación en la educación">
+
+                <h3>Computación en la Educación</h3>
+
+                <p>
+                    Aprende a integrar las TIC en los procesos educativos
+                    mediante herramientas tecnológicas.
+                </p>
+                <button onclick="abrirCurso(1)">
+                   Ver módulos →
+                </button>
+
+            </article>
+
+
+            <!-- CURSO 2 -->
+
+            <article class="tarjeta-curso">
+
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80"
+                     alt="Didáctica de la educación tecnológica">
+
+                <h3>Didáctica de la Educación Tecnológica</h3>
+
+                <p>
+                    Desarrolla estrategias didácticas para mejorar
+                    los procesos de enseñanza y aprendizaje.
+                </p>
+
+                <button onclick="abrirCurso(2)">
+                    Ver módulos →
+                </button>
+
+            </article>
+
+
+            <!-- CURSO 3 -->
+
+            <article class="tarjeta-curso">
+
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80"
+                     alt="Herramientas digitales">
+
+                <h3>Herramientas Digitales para la Educación</h3>
+
+                <p>
+                    Conoce y aplica herramientas como Google Workspace,
+                    Canva y plataformas educativas.
+                </p>
+
+                <button onclick="abrirCurso(3)">
+                    Ver módulos →
+                </button>
+
+            </article>
+
+
+            <!-- CURSO 4 -->
+
+            <article class="tarjeta-curso">
+
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80"
+                     alt="Diseño de recursos digitales">
+
+                <h3>Diseño de Recursos Digitales Educativos</h3>
+
+                <p>
+                    Crea materiales interactivos y recursos digitales
+                    para potenciar el aprendizaje.
+                </p>
+
+                <button onclick="abrirCurso(4)">
+                    Ver módulos →
+                </button>
+
+            </article>
+
+
+            <!-- CURSO 5 -->
+
+            <article class="tarjeta-curso">
+
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80"
+                     alt="Gestión de aulas virtuales">
+
+                <h3>Gestión de Aulas Virtuales</h3>
+
+                <p>
+                    Aprende a organizar y administrar entornos virtuales
+                    de aprendizaje.
+                </p>
+
+                <button onclick="abrirCurso(5)">
+                    Ver módulos →
+                </button>
+
+            </article>
+
+
+            <!-- CURSO 6 -->
+
+            <article class="tarjeta-curso">
+
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80"
+                     alt="Innovación y proyectos educativos">
+
+                <h3>Innovación y Proyectos Educativos</h3>
+
+                <p>
+                    Desarrolla proyectos tecnológicos que respondan
+                    a necesidades educativas.
+                </p>
+
+                <button onclick="abrirCurso(6)">
+                    Ver módulos →
+                </button>
+
+            </article>
+
+        </div>
+
+
+        <!-- FRASE EDUCATIVA -->
+
+        <div class="frase-aula">
+            ✦ ¡Juntos aprendemos, creamos y transformamos la educación! ✦
+        </div>
+
+    </div>
+
+
+    <!-- BANNER INFERIOR -->
+
+    <div class="banner-aula">
+
+        <div class="banner-contenido">
+
+            <h2>
+                La educación con tecnología<br>
+                no es el futuro, es el presente.
+            </h2>
+
+            <p>¡Tú puedes transformar tu aprendizaje!</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VENTANA SOBRE EDUCA EDW -->
+<!-- VENTANA FLOTANTE MI PERFIL -->
+
+<div class="modal-perfil" id="modalPerfil">
+
+    <div class="contenido-modal-perfil">
+
+        <button class="cerrar-perfil" onclick="cerrarPerfil()">×</button>
+
+        <h2>👤 Mi perfil</h2>
+        <p class="subtitulo-perfil">Personaliza tu perfil de estudiante</p>
+
+        <!-- FOTO -->
+        <div class="foto-perfil-container">
+
+            <img
+                id="fotoEstudiante"
+                src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                alt="Foto de perfil">
+
+            <label for="subirFoto" class="boton-subir-foto">
+                📷 Cambiar foto
+            </label>
+
+            <input
+                type="file"
+                id="subirFoto"
+                accept="image/*"
+                hidden>
+
+        </div>
+
+        <!-- DESCRIPCIÓN -->
+        <div class="descripcion-modal-perfil">
+
+            <label for="descripcionPerfil">Sobre mí</label>
+
+            <textarea
+                id="descripcionPerfil"
+                maxlength="500"
+                placeholder="Escribe una descripción sobre ti, tus intereses, habilidades y metas..."></textarea>
+
+        </div>
+
+        <button class="guardar-perfil" onclick="guardarPerfil()">
+            💾 Guardar cambios
+        </button>
+
+        <p id="mensajePerfil"></p>
+
+    </div>
+
+</div>
+<div class="modal-informacion" id="modalInformacion">
+
+    <div class="contenido-modal">
+
+        <button class="cerrar-modal" onclick="cerrarInformacion()">
+            ×
+        </button>
+
+        <div class="icono-modal">
+            🎓
+        </div>
+
+        <h2>Sobre EDUCA EDW</h2>
+
+        <p>
+            EDUCA EDW es una plataforma educativa digital diseñada
+            para fortalecer el aprendizaje y desarrollar habilidades
+            tecnológicas mediante cursos, recursos y actividades educativas.
+        </p>
+
+        <div class="informacion-opciones">
+
+            <div>
+                <span>📚</span>
+                <h3>Cursos</h3>
+                <p>Aprende diferentes temas relacionados con la educación y la tecnología.</p>
+            </div>
+
+            <div>
+                <span>💻</span>
+                <h3>Recursos digitales</h3>
+                <p>Explora materiales y herramientas que apoyan tu aprendizaje.</p>
+            </div>
+
+            <div>
+                <span>📝</span>
+                <h3>Actividades</h3>
+                <p>Practica lo aprendido mediante actividades y evaluaciones.</p>
+            </div>
+
+        </div>
+
+        <button class="boton-modal" onclick="cerrarInformacion()">
+            ¡Entendido!
+        </button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+<!-- MÓDULO 1: COMPUTACIÓN EN LA EDUCACIÓN -->
+
+<section class="pagina-modulo" id="moduloComputacion">
+
+    <header class="cabecera-aula cabecera-modulo">
+
+        <div class="logo-aula">
+            <span class="logo-icono">E</span>
+
+            <div class="logo-texto">
+                <strong>EDUCA EDW</strong>
+                <small>Tecnología que impulsa el aprendizaje</small>
+            </div>
+        </div>
+
+        <nav class="menu-aula">
+            <a href="#" onclick="volverCursos(event)">
+                ← Volver a cursos
+            </a>
+        </nav>
+
+    </header>
+
+    <main class="contenido-modulo">
+
+        <a href="#" class="volver-modulo"
+           onclick="volverCursos(event)">
+            ← Volver al curso
+        </a>
+
+        <!-- BANNER DEL MÓDULO -->
+
+        <section class="banner-modulo">
+
+            <div class="icono-modulo">🖥️</div>
+
+            <div class="texto-banner-modulo">
+
+                <span>MÓDULO 1</span>
+
+                <h1>
+                    Introducción a la Computación en la Educación
+                </h1>
+
+                <p>
+                    En este módulo conocerás cómo la computadora
+                    y la tecnología pueden apoyar los procesos
+                    de enseñanza y aprendizaje.
+                </p>
+
+            </div>
+
+            <div class="ilustracion-modulo">
+                💻📚
+            </div>
+
+        </section>
+
+
+        <!-- RECURSOS DEL MÓDULO -->
+
+        <div class="recursos-modulo">
+
+           <!-- VIDEO DE YOUTUBE -->
+
+<article class="recurso-card video-card">
+
+    <div class="reproductor-video">
+
+        <iframe
+            src="https://www.youtube.com/embed/acwMcIOtRYE"
+            title="La computadora en la educación"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <h2>La computadora en la educación</h2>
+
+    <p>
+        Observa el video y reconoce cómo la tecnología
+        puede complementar el trabajo del docente.
+    </p>
+
+    <a
+        class="boton-recurso"
+        href="https://www.youtube.com/watch?v=acwMcIOtRYE"
+        target="_blank"
+        rel="noopener"
+    >
+        Ver en YouTube ↗
+    </a>
+
+</article>
+
+            <!-- DOCUMENTO PDF -->
+
+            <article class="recurso-card documento-card">
+
+                <div class="icono-documento">📄</div>
+
+                <h2>Documento de lectura</h2>
+
+                <h3>
+                    La computadora como herramienta educativa
+                </h3>
+
+                <p>
+                    Artículo académico · 5 páginas · PDF
+                </p>
+
+                <p class="detalle-documento">
+                    Lectura sobre programación, programas educativos
+                    y el uso de la computadora como apoyo al docente.
+                </p>
+
+                <a
+                    class="boton-recurso"
+                    href="computadora-herramienta-educativa.pdf"
+                    target="_blank"
+                >
+                    Abrir documento PDF ↗
+                </a>
+
+            </article>
+
+
+            <!-- ACTIVIDAD INTERACTIVA -->
+
+            <article class="recurso-card actividad-card">
+
+                <div class="icono-actividad">🧩</div>
+
+                <span class="etiqueta-actividad">
+                    ACTIVIDAD INTERACTIVA
+                </span>
+
+                <h2>Reflexiona y responde</h2>
+
+                <p class="pregunta-reflexion">
+                    Según el documento y el video:
+
+                    ¿De qué manera puede la computadora apoyar
+                    al docente en el proceso de enseñanza sin
+                    reemplazar su labor? Menciona un ejemplo.
+                </p>
+
+                <label for="respuestaReflexion">
+                    Escribe tu reflexión:
+                </label>
+
+                <textarea
+                    id="respuestaReflexion"
+                    rows="5"
+                    placeholder="Escribe aquí tu respuesta..."
+                ></textarea>
+
+                <button
+                    class="boton-recurso"
+                    onclick="enviarReflexion()"
+                >
+                    Enviar respuesta
+                </button>
+
+                <p
+                    id="mensajeReflexion"
+                    class="mensaje-reflexion"
+                ></p>
+
+            </article>
+
+        </div>
+
+        <p class="nota-modulo">
+            ✦ Lee, observa y participa. Tu reflexión te ayudará
+            a relacionar la tecnología con tu futura práctica docente.
+        </p>
+
+    </main>
+
+</section>
+<!-- BIBLIOTECA DE RECURSOS DIGITALES -->
+<section class="pagina-recursos" id="paginaRecursos">
+
+    <main class="contenido-recursos">
+
+        <a href="#" class="volver-recursos"
+           onclick="volverCursosDesdeRecursos(event)">
+            ← Volver a Mis Cursos
+        </a>
+
+        <!-- ENCABEZADO -->
+        <section class="encabezado-recursos">
+
+            <div class="icono-biblioteca">🗂️💡</div>
+
+            <div>
+                <span class="subtitulo-recursos">
+                    MÓDULOS · BIBLIOTECA
+                </span>
+
+                <h1>Biblioteca de Recursos Digitales</h1>
+
+                <p>
+                    Accede a plantillas didácticas, guías metodológicas,
+                    bancos multimedia y herramientas tecnológicas gratuitas
+                    para potenciar tus clases y proyectos.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- FILTROS -->
+        <div class="filtros-recursos">
+
+            <button class="filtro-activo"
+                    onclick="filtrarRecursos('todos', this)">
+                Todos
+            </button>
+
+            <button onclick="filtrarRecursos('guias', this)">
+                📄 Guías y Plantillas
+            </button>
+
+            <button onclick="filtrarRecursos('herramientas', this)">
+                🛠️ Herramientas Web
+            </button>
+
+            <button onclick="filtrarRecursos('multimedia', this)">
+                🎬 Bancos Multimedia
+            </button>
+
+        </div>
+
+        <!-- TARJETAS DE RECURSOS -->
+        <div class="rejilla-recursos">
+
+            <!-- ========================= -->
+            <!-- GUÍAS Y PLANTILLAS -->
+            <!-- ========================= -->
+
+            <article class="tarjeta-recurso" data-categoria="guias">
+
+                <span class="etiqueta-recurso">GUÍA DOCENTE</span>
+
+                <div class="simbolo-recurso">📘</div>
+
+                <h2>Competencias digitales docentes</h2>
+
+                <p>
+                    Orientaciones para integrar la tecnología,
+                    comunicación, creación de contenidos, seguridad
+                    digital y resolución de problemas en la educación.
+                </p>
+
+                <a href="https://www.unesco.org/en/digital-education"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Consultar UNESCO ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="guias">
+
+                <span class="etiqueta-recurso">PLANIFICACIÓN</span>
+
+                <div class="simbolo-recurso">🗓️</div>
+
+                <h2>Formato de sesión de aprendizaje</h2>
+
+                <p>
+                    Organiza propósito, competencia, capacidad,
+                    desempeño, criterios, evidencias, actividades,
+                    recursos y evaluación formativa.
+                </p>
+
+                <a href="https://www.gob.pe/minedu"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Consultar MINEDU ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="guias">
+
+                <span class="etiqueta-recurso">EVALUACIÓN</span>
+
+                <div class="simbolo-recurso">📋</div>
+
+                <h2>Rúbricas y listas de cotejo</h2>
+
+                <p>
+                    Plantillas para establecer criterios observables,
+                    evaluar evidencias, registrar avances y brindar
+                    retroalimentación a los estudiantes.
+                </p>
+
+                <a href="https://docs.google.com/document/u/0/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Crear plantilla ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="guias">
+
+                <span class="etiqueta-recurso">TRABAJO COLABORATIVO</span>
+
+                <div class="simbolo-recurso">👥</div>
+
+                <h2>Proyectos y trabajo en equipo</h2>
+
+                <p>
+                    Aprende a organizar proyectos educativos mediante
+                    retos, investigación, roles, planificación,
+                    elaboración de productos y reflexión.
+                </p>
+
+                <a href="https://www.canva.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Diseñar proyecto ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="guias">
+
+                <span class="etiqueta-recurso">MATERIAL DIDÁCTICO</span>
+
+                <div class="simbolo-recurso">📝</div>
+
+                <h2>Fichas de aprendizaje</h2>
+
+                <p>
+                    Recursos para organizar actividades, ejercicios,
+                    preguntas de reflexión, prácticas y tareas
+                    para los estudiantes.
+                </p>
+
+                <a href="https://www.canva.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Crear fichas ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="guias">
+
+                <span class="etiqueta-recurso">ORGANIZACIÓN</span>
+
+                <div class="simbolo-recurso">📅</div>
+
+                <h2>Planificación curricular</h2>
+
+                <p>
+                    Organiza competencias, actividades, unidades,
+                    contenidos, objetivos y tiempos para desarrollar
+                    una planificación educativa.
+                </p>
+
+                <a href="https://www.gob.pe/minedu"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Revisar recursos ↗
+                </a>
+
+            </article>
+
+
+            <!-- ========================= -->
+            <!-- HERRAMIENTAS WEB -->
+            <!-- ========================= -->
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">DISEÑO VISUAL</span>
+
+                <div class="simbolo-recurso">🎨</div>
+
+                <h2>Canva</h2>
+
+                <p>
+                    Crea presentaciones, infografías, fichas,
+                    afiches, organizadores visuales y materiales
+                    didácticos para tus clases.
+                </p>
+
+                <a href="https://www.canva.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Abrir Canva ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">AULA VIRTUAL</span>
+
+                <div class="simbolo-recurso">🏫</div>
+
+                <h2>Google Classroom</h2>
+
+                <p>
+                    Organiza cursos, publica actividades,
+                    comparte documentos, recibe trabajos
+                    y comunica indicaciones a tus estudiantes.
+                </p>
+
+                <a href="https://classroom.google.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Abrir Classroom ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">ACTIVIDADES INTERACTIVAS</span>
+
+                <div class="simbolo-recurso">🧩</div>
+
+                <h2>Genially</h2>
+
+                <p>
+                    Elabora presentaciones interactivas,
+                    juegos educativos, mapas, actividades,
+                    infografías y contenidos animados.
+                </p>
+
+                <a href="https://genially.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Explorar Genially ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">EVALUACIÓN RÁPIDA</span>
+
+                <div class="simbolo-recurso">🎯</div>
+
+                <h2>Quizizz / Wayground</h2>
+
+                <p>
+                    Crea cuestionarios, prácticas y actividades
+                    de repaso para evaluar conocimientos
+                    y reforzar el aprendizaje.
+                </p>
+
+                <a href="https://wayground.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Explorar plataforma ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">DOCUMENTOS Y DATOS</span>
+
+                <div class="simbolo-recurso">📊</div>
+
+                <h2>Google Docs, Sheets y Forms</h2>
+
+                <p>
+                    Redacta documentos, organiza registros,
+                    crea hojas de cálculo, encuestas
+                    y formularios para actividades educativas.
+                </p>
+
+                <a href="https://workspace.google.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Explorar Workspace ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">PROGRAMACIÓN</span>
+
+                <div class="simbolo-recurso">💻</div>
+
+                <h2>Scratch</h2>
+
+                <p>
+                    Aprende programación mediante bloques
+                    para crear animaciones, historias,
+                    videojuegos y proyectos interactivos.
+                </p>
+
+                <a href="https://scratch.mit.edu/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Abrir Scratch ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="herramientas">
+
+                <span class="etiqueta-recurso">PIZARRA DIGITAL</span>
+
+                <div class="simbolo-recurso">🖊️</div>
+
+                <h2>Padlet</h2>
+
+                <p>
+                    Organiza ideas, opiniones, imágenes,
+                    videos, trabajos colaborativos
+                    y aportes de los estudiantes.
+                </p>
+
+                <a href="https://padlet.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Explorar Padlet ↗
+                </a>
+
+            </article>
+
+
+            <!-- ========================= -->
+            <!-- BANCOS MULTIMEDIA -->
+            <!-- ========================= -->
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">FOTOGRAFÍAS</span>
+
+                <div class="simbolo-recurso">📷</div>
+
+                <h2>Unsplash</h2>
+
+                <p>
+                    Fotografías de naturaleza, personas,
+                    tecnología, lugares y objetos para
+                    ilustrar proyectos y presentaciones.
+                </p>
+
+                <a href="https://unsplash.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Buscar imágenes ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">IMÁGENES Y VECTORES</span>
+
+                <div class="simbolo-recurso">🖼️</div>
+
+                <h2>Pixabay</h2>
+
+                <p>
+                    Encuentra fotografías, ilustraciones,
+                    vectores y recursos visuales
+                    para tus materiales educativos.
+                </p>
+
+                <a href="https://pixabay.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Visitar Pixabay ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">ICONOS</span>
+
+                <div class="simbolo-recurso">🔎</div>
+
+                <h2>Flaticon</h2>
+
+                <p>
+                    Busca iconos para diapositivas,
+                    infografías, fichas, interfaces
+                    y recursos digitales.
+                </p>
+
+                <a href="https://www.flaticon.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Explorar iconos ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">VIDEOS EDUCATIVOS</span>
+
+                <div class="simbolo-recurso">🎥</div>
+
+                <h2>YouTube</h2>
+
+                <p>
+                    Localiza tutoriales, explicaciones,
+                    demostraciones y videos educativos.
+                    Verifica la fuente y el contenido.
+                </p>
+
+                <a href="https://www.youtube.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Buscar videos ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">AUDIO Y MÚSICA</span>
+
+                <div class="simbolo-recurso">🎧</div>
+
+                <h2>Biblioteca de audio de YouTube</h2>
+
+                <p>
+                    Explora música y efectos de sonido
+                    para videos, presentaciones audiovisuales
+                    y proyectos educativos.
+                </p>
+
+                <a href="https://www.youtube.com/audiolibrary"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Abrir biblioteca ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">VIDEOS Y ANIMACIONES</span>
+
+                <div class="simbolo-recurso">🎞️</div>
+
+                <h2>Pexels</h2>
+
+                <p>
+                    Encuentra fotografías y videos
+                    para crear presentaciones, proyectos,
+                    materiales didácticos y contenido educativo.
+                </p>
+
+                <a href="https://www.pexels.com/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Explorar Pexels ↗
+                </a>
+
+            </article>
+
+
+            <article class="tarjeta-recurso" data-categoria="multimedia">
+
+                <span class="etiqueta-recurso">ILUSTRACIONES</span>
+
+                <div class="simbolo-recurso">🖍️</div>
+
+                <h2>Openclipart</h2>
+
+                <p>
+                    Busca ilustraciones y dibujos
+                    para complementar fichas,
+                    presentaciones y recursos escolares.
+                </p>
+
+                <a href="https://openclipart.org/"
+                   target="_blank"
+                   class="boton-biblioteca">
+                    Buscar ilustraciones ↗
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- PIE -->
+        <div class="pie-biblioteca">
+
+            <strong>EDUCA EDW</strong>
+
+            <span>Canales de Atención y Tutoría</span>
+
+            <span>📞 COMUNICACIÓN DIRECTA</span>
+
+        </div>
+
+    </main>
+
+</section>
+<!-- VENTANA DE CONTACTOS -->
+<div id="ventanaContactos" class="ventana-contactos">
+
+    <div class="contenido-contactos">
+
+        <button class="cerrar-contactos"
+                onclick="cerrarContactos()">
+            ✕
+        </button>
+
+        <div class="icono-contacto">👤</div>
+
+        <h2>Centro de Contactos</h2>
+
+        <p>¿Necesitas más información sobre EDUCA EDW?</p>
+
+        <div class="tarjeta-contacto">
+
+            <div class="avatar-contacto">E</div>
+
+            <div class="datos-contacto">
+                <h3>EDUCA EDW</h3>
+                <p>Atención e información educativa</p>
+                <span>📱 +51 913 762 283</span>
+            </div>
+
+            <a href="https://wa.me/51913762283?text=Hola,%20quisiera%20obtener%20más%20información%20sobre%20EDUCA%20EDW."
+               target="_blank"
+               class="boton-hablar">
+
+                💬 Hablar
+
+            </a>
+
+        </div>
+
+        <p class="mensaje-contacto">
+            Estamos disponibles para ayudarte y brindarte
+            información sobre nuestros cursos y recursos educativos.
+        </p>
+
+    </div>
+
+</div>
+<script src="mejoras.js"></script>
+</body>
+</html>

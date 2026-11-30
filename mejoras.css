@@ -1,0 +1,22 @@
+/* EDUCA EDW - mejoras: fondo animado, cursos, juego, progreso */
+body{background:linear-gradient(135deg,#e6f0ff,#f8fbff 50%,#e6f7ef)}
+#fondo{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.portada,.registro,.aula,.pagina-modulo,.pagina-recursos,.pagina-extra,footer{position:relative;z-index:1;background:transparent!important}
+.modal-informacion,.modal-perfil,.ventana-contactos{z-index:9999}
+.pagina-extra{display:none;min-height:100vh}
+.caja{max-width:1000px;margin:auto;padding:30px 5% 60px;display:grid;gap:20px}
+.pestanas{display:flex;gap:10px;flex-wrap:wrap}
+.pestanas button,.opt{padding:12px 18px;border-radius:12px;border:2px solid #bfdbfe;background:#fff;cursor:pointer;font-size:1rem;transition:.2s}
+.pestanas button:hover,.opt:hover{transform:translateY(-2px);border-color:#2563eb}
+.pestanas .act{background:#2563eb;color:#fff;border-color:#2563eb}
+.recurso-card ul{margin:12px 0 12px 22px;line-height:1.8}
+.opt{display:block;width:100%;text-align:left;margin-top:10px}
+.opt.ok{background:#dcfce7;border-color:#22c55e}.opt.mal{background:#fee2e2;border-color:#ef4444}
+#fb{margin-top:10px;font-weight:600}
+#progresoGlobal{background:#fff;border-radius:16px;padding:16px 22px;margin:0 0 20px;box-shadow:0 6px 18px #2563eb1a}
+.barra{height:12px;background:#e2e8f0;border-radius:9px;overflow:hidden;margin-top:8px}
+.barra i{display:block;height:100%;background:linear-gradient(90deg,#2563eb,#22c55e);transition:width .6s}
+#tablero{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.carta{min-height:96px;padding:8px;border-radius:14px;border:2px solid #bfdbfe;background:#2563eb;color:transparent;font-size:.85rem;cursor:pointer;transition:.3s}
+.carta.vol{background:#fff;color:#1e293b}.carta.par{background:#dcfce7;border-color:#22c55e;color:#14532d}
+@media(max-width:600px){#tablero{grid-template-columns:repeat(3,1fr)}}
